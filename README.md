@@ -1,16 +1,24 @@
-## Hi there 👋
+# 👋 Hi, I'm Agustín Palópoli
 
-<!--
-**AgustinPalopoli/AgustinPalopoli** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Python Developer | Django | AI & Data Science**
 
-Here are some ideas to get you started:
+I'm a Python developer specialized in **Django**, with interest in Artificial Intelligence and Data Science.  
+I build **scalable fullstack web applications** with relational databases and clean architectures.  
+🌱 I’m currently learning AI and Machine Learning with Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack
+- **Languages:** Python, JavaScript, SQL  
+- **Frameworks:** Django, ReportLab  
+- **Databases:** PostgreSQL, MySQL, SQLite  
+- **Data Science:** Pandas, Scikit-learn, Matplotlib  
+- **DevOps:** Microsoft Azure, Ubuntu  
+
+---
+
+### 📫 Get in Touch
+- 📧 Email: [agustinpalopoli1@gmail.com](mailto:agustinpalopoli1@gmail.com)  
+- 💼 LinkedIn: [linkedin.com/in/agustin-palopoli-220739368](https://www.linkedin.com/in/agustin-palopoli-220739368)  
+
+---
